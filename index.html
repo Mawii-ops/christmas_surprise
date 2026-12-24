@@ -158,26 +158,69 @@ h1,h2,h3,p{margin-top:0}
     </div></div>
   </section>
 
-  <!-- PHOTO COLLAGE -->
-  <section class="screen" id="photos">
-    <div class="stage plaid"><div class="card" style="padding-top:34px">
-      <div style="text-align:center;font-size:34px;color:#d9a83e">★</div>
-      <div class="photos-tree">
-        <div class="photo-row" style="width:36%"><label class="photo-slot"><span>Add photo 1</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label></div>
-        <div class="tree-words">You're my</div>
-        <div class="photo-row">
-          <label class="photo-slot"><span>Add photo 2</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label>
-          <label class="photo-slot"><span>Add photo 3</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label>
-          <label class="photo-slot"><span>Add photo 4</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label>
-        </div>
-        <div class="photo-row">
-          <label class="photo-slot"><span>Add photo 5</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label>
-          <label class="photo-slot"><span>Add photo 6</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label>
-          <label class="photo-slot"><span>Add photo 7</span><input type="file" accept="image/*" onchange="loadPhoto(this)"></label>
-        </div>
-        <div class="tree-words">Christmas Wish</div>
+  
+<!-- PHOTO COLLAGE -->
+<section class="screen" id="photos">
+  <div class="stage plaid">
+    <div class="card" style="padding-top:34px">
+
+      <div style="text-align:center;font-size:34px;color:#d9a83e">
+        ★
       </div>
-      <p class="s
+
+      <div class="photos-tree">
+
+        <!-- FIRST PHOTO -->
+        <div class="photo-row" style="width:36%">
+          <div class="photo-slot">
+            <img src="IMG_0717.jpeg" alt="Photo 1">
+          </div>
+        </div>
+
+        <div class="tree-words">You're my</div>
+
+        <!-- MIDDLE THREE PHOTOS -->
+        <div class="photo-row">
+          <div class="photo-slot">
+            <img src="IMG_1026.jpeg" alt="Photo 2">
+          </div>
+
+          <div class="photo-slot">
+            <img src="IMG_1049.jpeg" alt="Photo 3">
+          </div>
+
+          <div class="photo-slot">
+            <img src="IMG_1080.jpeg" alt="Photo 4">
+          </div>
+        </div>
+
+        <!-- BOTTOM THREE PHOTOS -->
+        <div class="photo-row">
+          <div class="photo-slot">
+            <img src="IMG_1188.jpeg" alt="Photo 5">
+          </div>
+
+          <div class="photo-slot">
+            <img src="IMG_1745.jpeg" alt="Photo 6">
+          </div>
+
+          <div class="photo-slot">
+            <img src="IMG_1747.jpeg" alt="Photo 7">
+          </div>
+        </div>
+
+        <div class="tree-words">Christmas Wish</div>
+
+      </div>
+
+      <button class="back" onclick="go('menu')">
+        BACK
+      </button>
+
+    </div>
+  </div>
+</section>
+
 
   <!-- COUPONS -->
   <section class="screen" id="coupons">
